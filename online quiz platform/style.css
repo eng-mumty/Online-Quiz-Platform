@@ -1,0 +1,79 @@
+:root {
+    --primary: #7C3AED;
+    --success: #10B981;
+    --error: #EF4444;
+    --bg: #F8FAFC;
+    --text: #1E293B;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container { width: 90%; max-width: 500px; }
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.hidden { display: none; }
+
+h1 span { color: var(--primary); }
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+button:hover { opacity: 0.9; transform: translateY(-2px); }
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.option-btn {
+    background: #F1F5F9;
+    color: var(--text);
+    text-align: left;
+    border: 2px solid transparent;
+}
+
+.option-btn:hover { background: #E2E8F0; }
+
+.correct { background: var(--success) !important; color: white; }
+.wrong { background: var(--error) !important; color: white; }
+
+.progress-container {
+    background: #E2E8F0;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#progress-bar {
+    background: var(--primary);
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: 0.5s;
+}

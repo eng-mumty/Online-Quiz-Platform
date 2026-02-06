@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qubit | Online Quiz Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="start-screen" class="card">
+            <h1>Welcome to <span>Qubit</span></h1>
+            <p>Ma diyaar u tahay inaad tijaabiso aqoontaada?</p>
+            <button id="start-btn">Bilow Quiz-ka</button>
+        </div>
+
+        <div id="quiz-screen" class="card hidden">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+                <div class="stats">
+                    <span id="question-number">Su'aasha: 1/5</span>
+                    <span id="timer">Saacada: 15s</span>
+                </div>
+            </div>
+            
+            <h2 id="question-text">Su'aashu halkan ayay ka soo muuqan doontaa?</h2>
+            
+            <div id="option-container" class="options">
+                </div>
+
+            <button id="next-btn" class="hidden">Next →</button>
+        </div>
+
+        <div id="result-screen" class="card hidden">
+            <h2>Natiijadaada!</h2>
+            <div class="score-circle">
+                <span id="final-score">0</span>
+            </div>
+            <p id="result-message"></p>
+            <button onclick="location.reload()">Mar kale tijaabi</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
